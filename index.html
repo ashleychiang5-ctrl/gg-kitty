@@ -395,6 +395,11 @@
     filter:drop-shadow(0 4px 16px rgba(255,77,141,.25))}
   .price small{font-size:16px;font-weight:600;-webkit-text-fill-color:var(--muted)}
   .per{color:var(--mint);font-weight:800;font-size:15px;margin:9px 0 20px}
+  .feats{list-style:none;margin:0 0 24px;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.1);display:grid;gap:10px}
+  .feats li{position:relative;padding-left:26px;font-size:14.5px;line-height:1.45;color:var(--muted)}
+  .feats li::before{content:"✓";position:absolute;left:2px;top:0;color:var(--mint);font-weight:800}
+  .feats li.key{color:#fff;font-weight:700}
+  .sheet .feats{text-align:left;margin:0 0 20px}
   .plan .btn{width:100%;margin-top:auto}
   @media(max-width:860px){.plans{grid-template-columns:1fr;max-width:480px;margin-left:auto;margin-right:auto}
     .plan.hot{order:-1}}
@@ -620,16 +625,35 @@
           <p class="for" data-en="Try one moment" data-pt="Teste um momento" data-es="Prueba un momento">Try one moment</p>
           <div class="price">$15<small data-en=" / 1 clip" data-pt=" / 1 clipe" data-es=" / 1 clip"> / 1 clip</small></div>
           <p class="per" data-en="One clip, full edit" data-pt="Um clipe, edição completa" data-es="Un clip, edición completa">One clip, full edit</p>
+          <ul class="feats">
+            <li data-en="1 vertical clip, 9:16" data-pt="1 clipe vertical, 9:16" data-es="1 clip vertical, 9:16">1 vertical clip, 9:16</li>
+            <li data-en="I find your best moment" data-pt="Eu encontro seu melhor momento" data-es="Yo encuentro tu mejor momento">I find your best moment</li>
+            <li data-en="Hook text + full captions in your language" data-pt="Texto de gancho + legendas completas no seu idioma" data-es="Texto gancho + subtítulos completos en tu idioma">Hook text + full captions in your language</li>
+            <li data-en="Punch-ins, cuts and sound beats" data-pt="Zooms, cortes e batidas de som" data-es="Zooms, cortes y golpes de sonido">Punch-ins, cuts and sound beats</li>
+            <li data-en="Your name and logo, ready to post" data-pt="Seu nome e logo, pronto para postar" data-es="Tu nombre y logo, listo para publicar">Your name and logo, ready to post</li>
+            <li class="key" data-en="Delivered within 3 days of getting your footage" data-pt="Entrega em até 3 dias após receber seu material" data-es="Entrega en 3 días desde que recibo tu material">Delivered within 3 days of getting your footage</li>
+            <li class="key" data-en="1 free revision round" data-pt="1 rodada de revisão grátis" data-es="1 ronda de revisión gratis">1 free revision round</li>
+          </ul>
           <button class="btn ghost" type="button" data-order="starter" data-en="Order Starter" data-pt="Pedir Starter" data-es="Pedir Starter">Order Starter</button>
         </div>
 
         <div class="card plan hot">
-          <span class="badge" data-en="★ Most popular" data-pt="★ Mais popular" data-es="★ El más popular">★ Most popular</span>
+          <span class="badge" data-en="★ Recommended" data-pt="★ Recomendado" data-es="★ Recomendado">★ Recommended</span>
           <span class="rarity r-epic">EPIC</span>
           <h3>Creator</h3>
           <p class="for" data-en="A week of content" data-pt="Uma semana de conteúdo" data-es="Una semana de contenido">A week of content</p>
           <div class="price">$40<small data-en=" / 3 clips" data-pt=" / 3 clipes" data-es=" / 3 clips"> / 3 clips</small></div>
           <p class="per" data-en="≈ $13.33 per clip — save $5" data-pt="≈ $13,33 por clipe — economize $5" data-es="≈ $13,33 por clip — ahorra $5">≈ $13.33 per clip — save $5</p>
+          <ul class="feats">
+            <li data-en="3 vertical clips, 9:16" data-pt="3 clipes verticais, 9:16" data-es="3 clips verticales, 9:16">3 vertical clips, 9:16</li>
+            <li data-en="I find your 3 best moments" data-pt="Eu encontro seus 3 melhores momentos" data-es="Yo encuentro tus 3 mejores momentos">I find your 3 best moments</li>
+            <li data-en="Hook text + full captions in your language" data-pt="Texto de gancho + legendas completas no seu idioma" data-es="Texto gancho + subtítulos completos en tu idioma">Hook text + full captions in your language</li>
+            <li data-en="Punch-ins, cuts and sound beats" data-pt="Zooms, cortes e batidas de som" data-es="Zooms, cortes y golpes de sonido">Punch-ins, cuts and sound beats</li>
+            <li data-en="Same style across all 3 clips" data-pt="Mesmo estilo nos 3 clipes" data-es="El mismo estilo en los 3 clips">Same style across all 3 clips</li>
+            <li data-en="Your name and logo, ready to post" data-pt="Seu nome e logo, pronto para postar" data-es="Tu nombre y logo, listo para publicar">Your name and logo, ready to post</li>
+            <li class="key" data-en="Delivered within 3 days of getting your footage" data-pt="Entrega em até 3 dias após receber seu material" data-es="Entrega en 3 días desde que recibo tu material">Delivered within 3 days of getting your footage</li>
+            <li class="key" data-en="1 free revision round" data-pt="1 rodada de revisão grátis" data-es="1 ronda de revisión gratis">1 free revision round</li>
+          </ul>
           <button class="btn" type="button" data-order="creator" data-en="Order Creator" data-pt="Pedir Creator" data-es="Pedir Creator">Order Creator</button>
         </div>
 
@@ -639,6 +663,16 @@
           <p class="for" data-en="Stock up, or go long-form" data-pt="Estoque conteúdo, ou vá de vídeo longo" data-es="Acumula contenido, o haz un video largo">Stock up, or go long-form</p>
           <div class="price">$90<small data-en=" / 8 clips or 1 long + 3" data-pt=" / 8 clipes ou 1 longo + 3" data-es=" / 8 clips o 1 largo + 3"> / 8 clips or 1 long + 3</small></div>
           <p class="per" data-en="≈ $11.25 per clip at 8 clips — save $30" data-pt="≈ $11,25 por clipe em 8 clipes — economize $30" data-es="≈ $11,25 por clip en 8 clips — ahorra $30">≈ $11.25 per clip at 8 clips — save $30</p>
+          <ul class="feats">
+            <li data-en="8 vertical clips — or 1 long video + 3 Shorts" data-pt="8 clipes verticais — ou 1 vídeo longo + 3 Shorts" data-es="8 clips verticales — o 1 video largo + 3 Shorts">8 vertical clips — or 1 long video + 3 Shorts</li>
+            <li data-en="I find your best moments" data-pt="Eu encontro seus melhores momentos" data-es="Yo encuentro tus mejores momentos">I find your best moments</li>
+            <li data-en="Hook text + full captions in your language" data-pt="Texto de gancho + legendas completas no seu idioma" data-es="Texto gancho + subtítulos completos en tu idioma">Hook text + full captions in your language</li>
+            <li data-en="Punch-ins, cuts and sound beats" data-pt="Zooms, cortes e batidas de som" data-es="Zooms, cortes y golpes de sonido">Punch-ins, cuts and sound beats</li>
+            <li data-en="Same style across the whole set" data-pt="Mesmo estilo em todo o conjunto" data-es="El mismo estilo en todo el paquete">Same style across the whole set</li>
+            <li data-en="Your name and logo, ready to post" data-pt="Seu nome e logo, pronto para postar" data-es="Tu nombre y logo, listo para publicar">Your name and logo, ready to post</li>
+            <li class="key" data-en="Delivered within 3 days of getting your footage" data-pt="Entrega em até 3 dias após receber seu material" data-es="Entrega en 3 días desde que recibo tu material">Delivered within 3 days of getting your footage</li>
+            <li class="key" data-en="1 free revision round" data-pt="1 rodada de revisão grátis" data-es="1 ronda de revisión gratis">1 free revision round</li>
+          </ul>
           <button class="btn ghost" type="button" data-order="bundle" data-en="Order Bundle" data-pt="Pedir Bundle" data-es="Pedir Bundle">Order Bundle</button>
         </div>
       </div>
@@ -659,10 +693,10 @@
     <div class="wrap">
       <div class="sec-head"><span class="sec-num">03</span>
         <h2 data-en="Paid? Send your footage" data-pt="Pagou? Envie seu material" data-es="¿Pagaste? Envía tu material">Paid? Send your footage</h2></div>
-      <p class="sub" data-en="A VOD or recording link, plus the moments you love — no timestamps? I’ll hunt for the best beats. Delivery timing and any revision scope are confirmed with you before editing starts."
-         data-pt="Um link do VOD ou da gravação, e os momentos que você ama — sem timestamps? Eu procuro os melhores momentos. O prazo de entrega e o escopo de revisões são confirmados com você antes de a edição começar."
-         data-es="Un enlace del VOD o de la grabación, y los momentos que te encantan: ¿sin timestamps? Yo busco los mejores momentos. El plazo de entrega y el alcance de las revisiones se confirman contigo antes de empezar a editar.">
-        A VOD or recording link, plus the moments you love — no timestamps? I’ll hunt for the best beats. Delivery timing and any revision scope are confirmed with you before editing starts.</p>
+      <p class="sub" data-en="A VOD or recording link, plus the moments you love — no timestamps? I’ll hunt for the best beats. You get your clips within 3 days of sending your footage, with 1 free revision round."
+         data-pt="Um link do VOD ou da gravação, e os momentos que você ama — sem timestamps? Eu procuro os melhores momentos. Você recebe seus clipes em até 3 dias após enviar o material, com 1 rodada de revisão grátis."
+         data-es="Un enlace del VOD o de la grabación, y los momentos que te encantan: ¿sin timestamps? Yo busco los mejores momentos. Recibes tus clips en 3 días desde que envías el material, con 1 ronda de revisión gratis.">
+        A VOD or recording link, plus the moments you love — no timestamps? I’ll hunt for the best beats. You get your clips within 3 days of sending your footage, with 1 free revision round.</p>
       <p class="contact-line"
          data-en-html="Questions before ordering? Email me at <a href=&quot;mailto:ashleychiang5@gmail.com&quot;>ashleychiang5@gmail.com</a> — or fill in the brief below and send it by email."
          data-pt-html="Dúvidas antes de pedir? Envie um e-mail para <a href=&quot;mailto:ashleychiang5@gmail.com&quot;>ashleychiang5@gmail.com</a> — ou preencha o formulário abaixo e envie por e-mail."
@@ -749,10 +783,10 @@
         </details>
         <details>
           <summary data-en="How fast will I get my clips?" data-pt="Em quanto tempo recebo meus clipes?" data-es="¿En cuánto tiempo recibo mis clips?">How fast will I get my clips?</summary>
-          <p data-en="Timing depends on the package and current queue, and it’s confirmed with you before editing starts — along with any revision scope — so you always know where things stand."
-             data-pt="O prazo depende do pacote e da fila atual, e é confirmado com você antes de a edição começar — junto com o escopo de revisões — para você sempre saber como está."
-             data-es="El plazo depende del paquete y de la cola actual, y se confirma contigo antes de empezar a editar, junto con el alcance de las revisiones, para que siempre sepas cómo va todo.">
-            Timing depends on the package and current queue, and it’s confirmed with you before editing starts — along with any revision scope — so you always know where things stand.</p>
+          <p data-en="Within 3 days of getting your payment and footage link. Every order includes 1 free revision round: tell me everything you’d like changed in one message and I’ll update your clips."
+             data-pt="Em até 3 dias após receber seu pagamento e o link do material. Todo pedido inclui 1 rodada de revisão grátis: me diga em uma só mensagem tudo o que quer mudar e eu atualizo seus clipes."
+             data-es="En 3 días desde que recibo tu pago y el enlace del material. Cada pedido incluye 1 ronda de revisión gratis: dime en un solo mensaje todo lo que quieres cambiar y actualizo tus clips.">
+            Within 3 days of getting your payment and footage link. Every order includes 1 free revision round: tell me everything you’d like changed in one message and I’ll update your clips.</p>
         </details>
         <details>
           <summary data-en="Can you match my channel’s style?" data-pt="Você consegue seguir o estilo do meu canal?" data-es="¿Puedes seguir el estilo de mi canal?">Can you match my channel’s style?</summary>
@@ -801,8 +835,13 @@
     <h3 id="sheetTitle">Creator</h3>
     <div class="amt" id="sheetAmt">$40</div>
     <p class="desc" id="sheetDesc"></p>
+    <ul class="feats">
+            <li class="key" data-en="Delivered within 3 days of getting your footage" data-pt="Entrega em até 3 dias após receber seu material" data-es="Entrega en 3 días desde que recibo tu material">Delivered within 3 days of getting your footage</li>
+            <li class="key" data-en="1 free revision round" data-pt="1 rodada de revisão grátis" data-es="1 ronda de revisión gratis">1 free revision round</li>
+    </ul>
     <a class="btn" id="stripeBtn" href="#" target="_blank" rel="noopener" data-en="Pay securely with Stripe" data-pt="Pagar com segurança pela Stripe" data-es="Pagar de forma segura con Stripe">Pay securely with Stripe</a>
     <p class="secure" data-en="🔒 Card payments processed by Stripe" data-pt="🔒 Pagamentos com cartão processados pela Stripe" data-es="🔒 Pagos con tarjeta procesados por Stripe">🔒 Card payments processed by Stripe</p>
+    <p class="secure" style="margin-top:6px" data-en="Checkout opens under our store name, TheMaisonConnie" data-pt="O checkout abre com o nome da nossa loja, TheMaisonConnie" data-es="El checkout se abre con el nombre de nuestra tienda, TheMaisonConnie">Checkout opens under our store name, TheMaisonConnie</p>
   </div>
 </div>
 
